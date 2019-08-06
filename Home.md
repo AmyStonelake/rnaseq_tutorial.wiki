@@ -671,7 +671,9 @@ nano opening_lines.txt
 
 You should see the following appear in your terminal:
 
-![](http://korflab.ucdavis.edu/Unix_and_Perl/nano2.png)
+<img width="586" alt="Screen Shot 2019-08-06 at 9 13 29 AM" src="https://user-images.githubusercontent.com/41751561/62543657-54a9d980-b82c-11e9-8e1b-18b07bf2c7a8.png">
+
+
 
 The bottom of the nano window shows you a list of simple commands which are all accessible by typing 'Control' plus a letter. E.g. Control + X exits the program.
 
@@ -904,7 +906,6 @@ cat file.txt | sed 's/Chr1/Chromosome 1/' > file2.txt
 | [[Previous Section\|Logging-into-Amazon-Cloud]]          | [[This Section\|Unix-Bootcamp]]  | [[Next Section\|Environment]] |
 |:-------------------------------------------------------:|:-------------------------------:|:----------------------------:|
 | [[Logging-into-Amazon-Cloud\|Logging-into-Amazon-Cloud]] | [[Unix Bootcamp\|Unix-Bootcamp]] | [[Environment\|Environment]]  |
-
 
 
 
