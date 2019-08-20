@@ -1,4 +1,4 @@
-# 1-v. RNA-seq Data
+# 1. RNA-seq Data
 
 ## Obtain RNA-seq test data.
 
