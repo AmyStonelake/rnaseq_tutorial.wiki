@@ -19,7 +19,7 @@ module load fastqc
 fastqc *.fastq.gz
 
 ```
-
+scp username@biowulf.nih.gov:/path/to/data/file.html .
 ### Exercise
 
 Investigate the source/explanation for over-represented sequences:
@@ -51,6 +51,6 @@ module load multiqc
 multiqc .
 
 ```
-
+scp username@biowulf.nih.gov:/path/to/data/file.html .
 
 ---
