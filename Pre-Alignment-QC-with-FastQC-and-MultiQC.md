@@ -55,6 +55,7 @@ module load multiqc
 multiqc .
 
 ```
+Now move the file from Biowulf to your local machine using WinSCP if your are on Windows PC or the scp command you used before if your are on MacOS.
 ```bash
 scp username@biowulf.nih.gov:/path/to/data/file.html .
 ```
