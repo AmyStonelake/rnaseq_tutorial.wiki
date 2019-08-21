@@ -37,8 +37,8 @@ Investigate the source/explanation for over-represented sequences:
 ---
 # 2. MultiQC
 
-Learn more about MultiQC here
-*https://multiqc.info
+Learn more about MultiQC here:
+* https://multiqc.info
 Run MultiQC on your fastqc reports to generate a single summary report across all samples/replicates.
 
 ```bash
