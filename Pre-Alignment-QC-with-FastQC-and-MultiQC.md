@@ -19,7 +19,11 @@ module load fastqc
 fastqc *.fastq.gz
 
 ```
+Now transfer the file from Biowulf to your machine (laptop). Be sure to open a new terminal window for this command, or log out of Biowulf first.
+```bash
 scp username@biowulf.nih.gov:/path/to/data/file.html .
+```
+The dot "." means "here" so you are using scp to move a file from your dir on Biowulf to "here" (your local machine).
 ### Exercise
 
 Investigate the source/explanation for over-represented sequences:
@@ -51,6 +55,7 @@ module load multiqc
 multiqc .
 
 ```
+```bash
 scp username@biowulf.nih.gov:/path/to/data/file.html .
-
+```
 ---
