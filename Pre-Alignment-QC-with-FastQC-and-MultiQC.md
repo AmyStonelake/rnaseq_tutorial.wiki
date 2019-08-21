@@ -26,21 +26,13 @@ Investigate the source/explanation for over-represented sequences:
 - HINT: Try BLASTing them.
 
 ---
-## PRACTICAL EXERCISE 4
-
-Assignment: Run FASTQC on one of the additional fastq files you downloaded in the previous practical exercise. 
-
-* Hint: Remember that you stored this data in a separate working directory called ‘practice’.
-
-Run FASTQC on the file 'hcc1395_normal_1.fastq.gz' and answer these questions by examining the output.
-
+## PRACTICAL EXERCISE 
 **Questions**
 * How many total sequences are there?
 * What is the range (x - y) of read lengths observed?
 * What is the most common average sequence quality score?
 * What does the Adaptor Content warning tell us?
 
-Solution: When you are ready you can check your approach against the [Solutions](https://github.com/griffithlab/rnaseq_tutorial/wiki/Solutions#practical-exercise-4---data-qc)
 
 ---
 
@@ -48,7 +40,10 @@ Run MultiQC on your fastqc reports to generate a single summary report across al
 
 ```bash
 
-cd $RNA_HOME/data
+cd RNA_DATA_DIR/fastq_dir
+mkdir /fastqc_data
+mv *_fastqc.zip fastqc_data
+module load multiqc
 multiqc .
 
 ```
