@@ -23,8 +23,7 @@ The test data has been pre-filtered for reads that appear to map to chromosome 2
 
 ```bash
 
-echo $RNA_DATA_DIR
-mkdir -p $RNA_DATA_DIR
+mkdir RNA_DATA_DIR
 cd $RNA_DATA_DIR 
 wget http://genomedata.org/rnaseq-tutorial/HBR_UHR_ERCC_ds_5pc.tar
 
