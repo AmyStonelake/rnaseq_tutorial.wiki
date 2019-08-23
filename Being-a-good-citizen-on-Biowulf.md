@@ -5,11 +5,9 @@ Get a Globus account for transferring large files.
 [https://hpc.nih.gov/storage/globus.html](https://hpc.nih.gov/storage/globus.html)
 
 
-To run an interactive job on Biowulf, use the "sinteractive" command.  
-``
-[biowulf ~]$ sinteractive
-``
-``
+To run an interactive job on Biowulf, use the "sinteractive" command. You will see something like this on your screen.   
+
+```bash
 [username@biowulf ]$ sinteractive    
 salloc.exe: Pending job allocation 34516111    
 salloc.exe: job 34516111 queued and waiting for resources    
@@ -19,7 +17,7 @@ salloc.exe: Waiting for resource configuration
 salloc.exe: Nodes cn3317 are ready for job    
 srun: error: x11: no local DISPLAY defined, skipping    
 [username@cn3317 ]$     
-``
+```
 
 swarm
 
