@@ -4,6 +4,8 @@ See hpc.nih.gov to get a Biowulf account.
 Get a Globus account for transferring large files.   
 [https://hpc.nih.gov/storage/globus.html](https://hpc.nih.gov/storage/globus.html)
 
+To run jobs on Biowulf, you must designate them as interactive, batch or swarm
+
 
 To run an interactive job on Biowulf, use the "sinteractive" command. You will see something like this on your screen.   
 
