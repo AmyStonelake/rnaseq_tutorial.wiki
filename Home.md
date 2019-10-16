@@ -24,4 +24,4 @@ where "username" is either your NIH/Biowulf login or your student account number
 $ cd /data/username
 
 2. After you have logged into Biowulf, use the "sinteractive" command to start an interactive session.
-$ interactive
+$ sinteractive
