@@ -1,6 +1,5 @@
 Welcome to the rnaseq_tutorial wiki!
-
-## First things first 
+ 
 For this tutorial, you will be using either your own Biowulf account, or a student account. See the instructor to get the login and password for a student account.
  
 ### Logging into Biowulf from a Windows PC
