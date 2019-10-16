@@ -1,6 +1,6 @@
 Welcome to the rnaseq_tutorial wiki!
  
-For this tutorial, you will be using either your own Biowulf account, or a student account. See the instructor to get the login and password for a student account.
+For this tutorial, you will be using either your own Biowulf account, or a student account. If you do not have a Biowulf account, see the instructor to get the login and password for a student account.
  
 ### Logging into Biowulf from a Windows PC
 1. If you are using a Windows PC, you will need to download and install the PuTTy program (32 or 64 bit, check your machine to see which one you need). [https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
