@@ -11,7 +11,7 @@ For this tutorial, you will be using either your own Biowulf account, or a stude
 
 ### Logging into Biowulf from a Windows PC
 1. If you are using a Windows PC, you will need to download and install the PuTTy program (32 for 64 bit, check your machine to see which one you need). [https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
-2. After installing PuTTy, click on the desktop icon. A graphical interface will come up. Where it says "Host Name (or IP address) type "biowulf.nih.gov" (without the quotes). 
+2. After installing PuTTy, click on the desktop icon. A graphical interface will come up. Where it says "Host Name (or IP address) type "biowulf.nih.gov" (without the quotes). Leave the Port set at "22", and make sure the Connection Type is set to "SSH". 
 
 ### Logging into Biowulf from a Mac
 1. If you are on a Mac, you do not need PuTTy. Find the program "Terminal" on your machine, and enter the following statement at the prompt:
