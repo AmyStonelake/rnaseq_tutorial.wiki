@@ -9,3 +9,8 @@ For this tutorial, you will be using either your own Biowulf account, or a stude
 
 3. After you have logged into Biowulf, use the "sinteractive" command to start an interactive session. 
 
+Logging into Biowulf
+1. If you are using a Windows PC, you will need to download and install the PuTTy program [https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+2. If you are on a Mac, you do not need PuTTy. Find the program "Terminal" on your machine, and enter the following statement at the prompt:
+ssh username@biowulf.nih.gov
+where "username" is either your NIH/Biowulf login or your student number (student1, student2, etc.)
