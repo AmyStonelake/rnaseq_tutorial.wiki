@@ -3,8 +3,8 @@ Welcome to the rnaseq_tutorial wiki!
 For this tutorial, you will be using either your own Biowulf account, or a student account. If you do not have a Biowulf account, see the instructor to get the login and password for a student account.
  
 ### Logging into Biowulf from a Windows PC
-1. If you are using a Windows PC, you will need to download and install the PuTTy program (32 or 64 bit, check your machine to see which one you need). [https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
-2. After installing PuTTy, click on the desktop icon. A graphical interface will come up. Where it says "Host Name (or IP address) type "biowulf.nih.gov" (without the quotes). Leave the Port set at "22", and make sure the Connection Type is set to "SSH". Click on the "Open" button. 
+1. If you are using a Windows PC, you will need to download and install the PuTTY program (32 or 64 bit, check your machine to see which one you need). [https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+2. After installing PuTTY, click on the desktop icon. A graphical interface will come up. Where it says "Host Name (or IP address) type "biowulf.nih.gov" (without the quotes). Leave the Port set at "22", and make sure the Connection Type is set to "SSH". Click on the "Open" button. 
 3. If this is the first time logging into Biowulf with this account, you will see a warning message. Choose "yes". 
 4. You will be prompted for your userid. Enter your NIH/Biowulf ID or a student account number.
 5. Next you will be prompted for a password. **NOTE: The cursor does not move when you enter your password!** Don't let this fool you. Enter your password once and hit "return/enter" on your keyboard.
@@ -22,5 +22,5 @@ where "username" is either your NIH/Biowulf login or your student account number
 1. You will work in the /data directory of your account (or the student account). Use the "cd" command to change to the /data directory. 
 $ cd /data/username
 
-2. After you have logged into Biowulf, use the "sinteractive" command to start an interactive session.
+2. Now, use the "sinteractive" command to start an interactive session.
 $ sinteractive
