@@ -41,11 +41,10 @@ curl http://genomedata.org/rnaseq-tutorial/HBR_UHR_ERCC_ds_5pc.tar --output RNA_
 
 ```
 
-If you have trouble making the connection with the "wget" command see the instructor for an alternative way to get the data. 
 Unpack the test data using the "tar" command.  You should see 6 sets of paired end fastq files, one for each of our sample replicates above. We have 6 pairs (12 files) because in fastq format, read 1 and read 2 of a each read pair (fragment) are stored in separate files. The "tar" command is used to unpack compressed files in the ".tar" format. The flags "-xvf" are instructions for the "tar" command. Use the command "man tar" to find out what "-xvf" does. 
 
 ```
-tar -xvf HBR_UHR_ERCC_ds_5pc.tar
+tar -xvf RNA_Seq.tar
 ls
 ```
 
