@@ -3,7 +3,7 @@
 $ efetch -db nuccore -id NC_001501 -format gb > NC_001501.gb
 ```
 
-EFetch is one of NCBI's "E-Utilities" that allows access to NCBI databases from the command line. Each utility (EInfo, ESearch, EPost, EFetch, ELink, EGQuery, ESpell, ECitMatch) has required parameters.
+EFetch is one of NCBI's "[E-Utilities](https://www.ncbi.nlm.nih.gov/books/NBK25499/)" that allows access to NCBI databases from the command line. Each utility (EInfo, ESearch, EPost, EFetch, ELink, EGQuery, ESpell, ECitMatch) has required parameters.
 
 Your command line so far...
 ```
@@ -33,7 +33,7 @@ Sidebar: What is RefSeq?
 
 RefSeq is the NCBI Reference Sequence database, "a comprehensive, integrated, non-redundant, well-annotated set of reference sequences including genomic, transcript, and protein".
 
-RefSeq FAQ https://www.ncbi.nlm.nih.gov/books/NBK50679/
+[RefSeq FAQ](https://www.ncbi.nlm.nih.gov/books/NBK25499/)
 
 Moving on...what does "-format gb" mean? You can set the format of the returned information. Here, we are interested in GenBank format.
 
