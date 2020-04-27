@@ -15,7 +15,7 @@ Your command line so far...
 ```
 $ efetch -db nuccore
 ```
-TABLE 1 image
+TABLE 1 image 
 The second required parameter for EFetch is "UID",  a "unique identifier" for entries in the database. This can be either a single UID or a comma-delimited list of UIDs.
 ```
 -id NC_001501
